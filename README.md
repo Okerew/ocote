@@ -1,4 +1,5 @@
 # Ocote
+ <img src="ocote.png" alt="Ocote Logo" />
 
 Ocote is a library built on flask allowing for a socket like connection with encryption to a flask sever.
 
