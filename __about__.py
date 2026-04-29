@@ -1,7 +1,7 @@
 __title__ = 'ocote'
 __description__ = 'A library built on flask allowing for a socket like connection with encryption to a flask sever.'
 __url__ = 'https://github.com/Okerew/ocote'
-__version__ = '0.1.0'
+__version__ = '0.2.0'
 __author__ = 'Okerew'
 __author_email__ = 'okerewgroup@proton.me'
 __license__ = 'MIT'

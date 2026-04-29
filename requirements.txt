@@ -4,3 +4,4 @@ requests==2.33.1
 hatch==1.16.5
 hatchling==1.29.0
 twine==6.2.0
+numpy==2.4.4
